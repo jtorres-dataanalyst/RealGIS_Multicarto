@@ -1,0 +1,195 @@
+// /* You can add global styles to this file, and also import other style files */
+// // @import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+// html, body { height: 100%; }
+// body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+// .mat-mdc-dialog-surface{
+//     border-radius: 10px !important;
+//     box-shadow: 5px 5px 20px #2c2c2c !important;
+// }
+
+// .mat-grid-tile-content{
+//     justify-content: left !important;
+// }
+
+// // .material-icons {
+// //     font-family: 'Material Icons';
+// //     font-weight: normal;
+// //     font-style: normal;
+// //     font-size: 24px;  /* Preferred icon size */
+// //     display: inline-block;
+// //     line-height: 1;
+// //     text-transform: none;
+// //     letter-spacing: normal;
+// //     word-wrap: normal;
+// //     white-space: nowrap;
+// //     direction: ltr;
+// //     /* Support for all WebKit browsers. */
+// //     -webkit-font-smoothing: antialiased;
+// //     /* Support for Safari and Chrome. */
+// //     text-rendering: optimizeLegibility;
+// //     /* Support for Firefox. */
+// //     -moz-osx-font-smoothing: grayscale;
+// //     /* Support for IE. */
+// //     font-feature-settings: 'liga';
+// //   }
+
+// @font-face {
+//     font-family: 'CenturyGothic';
+//     src: url('./assets/fonts/CenturyGothic.ttf');
+// }
+  
+// * {
+//     font-family: 'CenturyGothic' !important; 
+// }
+
+/* Variables globales */
+:root {
+    --primary-font: 'Century Gothic', 'CenturyGothic', sans-serif;
+    --material-icons-font: 'Material Icons';
+  }
+  
+  /* Importación de fuentes */
+  @font-face {
+    font-family: 'CenturyGothic';
+    src: url('./assets/fonts/CenturyGothic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap; /* Mejora el rendimiento de carga de fuentes */
+  }
+  
+  /* Estilos base */
+  html, 
+  body { 
+    height: 100%; 
+    margin: 0;
+    font-family: var(--primary-font);
+  }
+  
+  /* Estilos Material Design */
+  .mat-mdc-dialog-surface {
+    border-radius: 10px !important;
+    box-shadow: 5px 5px 20px #2c2c2c !important;
+  }
+  
+  .mat-grid-tile-content {
+    justify-content: left !important;
+  }
+  
+  /* Configuración de íconos de Material */
+  .material-icons,
+  .mat-icon {
+    font-family: var(--material-icons-font) !important;
+    font-style: normal !important;
+    font-weight: normal !important;
+    font-size: 24px;
+    text-transform: none !important;
+    letter-spacing: normal;
+    word-wrap: normal;
+    white-space: nowrap;
+    direction: ltr;
+    display: inline-block;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'liga';
+  }
+  
+  /* Aplicación de Century Gothic a componentes específicos */
+  .mat-mdc-form-field,
+  .mat-mdc-select,
+  .mat-mdc-option,
+  .mat-mdc-button,
+  .mat-mdc-raised-button,
+  .mat-mdc-menu-item,
+  .mat-mdc-tab,
+  .mat-mdc-card,
+  .mat-mdc-card-title,
+  .mat-mdc-card-content,
+  .mat-mdc-list-item,
+  .mat-mdc-dialog-container,
+  .mdc-text-field,
+  .mdc-select,
+  .mat-mdc-tooltip,
+  .mat-mdc-snack-bar-container {
+    font-family: var(--primary-font) !important;
+  }
+  
+  /* Elementos de texto generales */
+  body, 
+  p, 
+  h1, h2, h3, h4, h5, h6, 
+  span, 
+  div, 
+  mat-label, 
+  mat-option,
+  mat-form-field,
+  mat-select,
+  at-option,
+  input,
+  textarea,
+  select,
+  button {
+    font-family: var(--primary-font) !important;
+  }
+  
+  /* Soporte específico para Leaflet */
+  .leaflet-container {
+    font-family: var(--primary-font) !important;
+  }
+  
+  /* Clases de utilidad para forzar fuentes específicas cuando sea necesario */
+  .force-century {
+    font-family: var(--primary-font) !important;
+  }
+  
+  .force-material-icons {
+    font-family: var(--material-icons-font) !important;
+  }
+
+  .mat-content{
+    display: block !important;
+  }
+
+  .mdc-checkbox__background, .mdc-radio__background{
+    width: 15px !important;
+    height: 15px !important;
+  }
+
+  .mdc-checkbox__ripple{
+    position: unset !important;
+  }
+
+  .mdc-radio-button__ripple{
+    position: fixed !important;
+  }
+
+  .mat-accent.mat-mdc-checkbox {
+    --mdc-checkbox-selected-pressed-icon-color: #005cbb !important;
+    --mdc-checkbox-selected-focus-icon-color: #005cbb !important; 
+    --mdc-checkbox-selected-hover-icon-color: #005cbb !important; 
+    --mdc-checkbox-selected-icon-color: #005cbb !important; 
+    --mdc-checkbox-selected-focus-state-layer-color: #005cbb !important; 
+    --mdc-checkbox-selected-hover-state-layer-color: #005cbb !important; 
+    --mdc-checkbox-unselected-pressed-state-layer-color: #005cbb !important; 
+  }
+
+  .mat-accent.mat-mdc-radio-button {
+    --mdc-radio-selected-pressed-icon-color: #005cbb !important;
+    --mdc-radio-selected-focus-icon-color: #005cbb !important; 
+    --mdc-radio-selected-hover-icon-color: #005cbb !important; 
+    --mdc-radio-selected-icon-color: #005cbb !important; 
+    --mdc-radio-selected-focus-state-layer-color: #005cbb !important; 
+    --mdc-radio-selected-hover-state-layer-color: #005cbb !important; 
+    --mdc-radio-unselected-pressed-state-layer-color: #005cbb !important; 
+  }
+
+.mat-mdc-radio-button.mat-mdc-radio-checked .mat-ripple-element, .mat-mdc-radio-button.mat-mdc-radio-checked .mdc-radio__background::before {
+  background-color: #ffffff !important;
+}
+
+.mdc-radio__inner-circle{
+  margin: -2.4px;
+}

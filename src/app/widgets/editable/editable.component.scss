@@ -1,0 +1,37 @@
+.LayersList{
+    width: auto;
+    cursor: pointer;
+}
+
+.widgetButton {
+    display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border: none;
+    cursor: pointer;
+    background: #ffffff;
+    margin-left: 8px;
+    //margin-top: 10px;
+}
+
+.name-wspace {
+    font-size: medium;
+    font-weight: bold;
+    //margin-left: 10px;
+    color: #173559;
+}
+
+.content-wspace {
+    font-size: small;
+    font-weight: lighter;
+    color: #173559;
+}
+
+.content-wspace-disabled{
+    font-size: small;
+    font-weight: lighter;
+    color: #c7c7c7;
+}

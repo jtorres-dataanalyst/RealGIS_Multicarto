@@ -1,0 +1,16 @@
+<div class="bar">
+  <div cdkDrag cdkDragRootElement=".cdk-overlay-pane" cdkDragBoundary=".cdk-overlay-container" cdkDragHandle class="drag">
+    <img id="iconBarTitle" class="widget-icon" src={{icon}}>
+    <span>
+      {{title}}
+    </span>
+  </div>
+  
+  <div class="icon-container">
+    <img id="iconBarTitle" class="widget-logo" src={{logo}}>
+    <img *ngIf=isDownload class="icon" src="assets/img/svg/downloadBD.svg" (click)="onDownloadClick()">
+    <img *ngIf="!isMinimized && includeMinimized" class="icon" src="assets/img/svg/minimizar.svg" (click)="onMinimizeClick()">
+    <img *ngIf="isMinimized && includeMinimized" class="icon" src="assets/img/svg/maximizar.svg" (click)="onMaximizeClick()">
+    <img class="icon" src="assets/img/svg/cerrar.svg" (click)="closeDialog()">
+  </div>
+</div>

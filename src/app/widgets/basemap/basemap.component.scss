@@ -1,0 +1,51 @@
+.BasemapGallery{
+    width: auto;
+    cursor: pointer;
+}
+
+mat-grid-tile {
+    background-color: #faf9fd;
+    transition: background-color 0.5s;
+}
+
+mat-grid-tile:hover {
+    background-color: #ececec;
+}
+
+.image-map {
+    width: 30%;
+    height: 80%;
+    border: 1px solid rgb(211, 211, 211);
+}
+
+.name-map {
+    font-size: small;
+    font-weight: bold;
+    margin-left: 10px;
+    color: #173559;
+}
+
+.description-map {
+    font-size: small;
+    font-weight: lighter;
+    margin-left: 10px;
+    color: #173559;
+}
+
+.selected, .selected:hover  {
+    background-color: rgb(196, 225, 235);
+}
+
+.widgetButton {
+    display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border: none;
+    cursor: pointer;
+    background: #ffffff;
+    margin-left: 8px;
+    //margin-top: 10px;
+}

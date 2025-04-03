@@ -1,0 +1,46 @@
+<div class="map-container">
+  <ngx-spinner type="ball-scale-multiple" size="medium"></ngx-spinner>
+  <div class="map-frame">
+    <div id="map">
+      <div class="widgetsButtons">
+
+        <button id="bmapabase" mat-icon-button matTooltip="Mapa Base" class="widgetButton"
+          (click)="openDialog('bmapabase', 'DialogBasemapGallery', baseMapGallery, position['pos1'])" 
+          *ngIf="projectEnvironment.widgets.baseMapGallery">
+          <img class="icon" src="assets/img/svg/basemapIcon.svg"/>
+        </button>
+
+        <button id="blistacapas" mat-icon-button matTooltip="Lista de Capas" class="widgetButton"
+          (click)="openDialog('blistacapas', 'DialogLayersList', layerList, position['pos2'])" 
+          *ngIf="projectEnvironment.widgets.layerList">
+          <img class="icon" src="assets/img/svg/layersIcon.svg"/>
+        </button>        
+                
+        <button id="bimprimir" mat-icon-button matTooltip="Imprimir" class="widgetButton"
+          (click)="openDialog('bimprimir', 'DialogPrint', print, position['top'])" 
+          *ngIf="projectEnvironment.widgets.print">
+          <img class="icon" src="assets/img/svg/printIcon.svg"/>
+        </button>
+
+        <button id="bpantalla" mat-icon-button matTooltip="Pantalla Completa" class="widgetButton"
+          (click)="openDialog('bpantalla', 'DialogFullScreen', fullscreen, position['topLeft'])" 
+          *ngIf="projectEnvironment.widgets.fullscreen">
+          <img class="icon" src="assets/img/svg/expandIcon.svg"/>
+        </button>
+        
+        <button id="beditar" mat-icon-button matTooltip="Editar" class="widgetButton"
+          (click)="openDialog('beditar', 'DialogEditable', editable, position['pos3'])" 
+          *ngIf="projectEnvironment.widgets.editable">
+          <img class="icon" src="assets/img/svg/editar.svg"/>
+        </button>
+        
+        <button id="bdibujar" mat-icon-button matTooltip="Añadir" class="widgetButton"
+          (click)="openDialog('bdibujar', 'DialogDraw', draw, position['pos4'])" 
+          *ngIf="projectEnvironment.widgets.draw">
+          <img class="icon" src="assets/img/svg/crear.svg"/>
+        </button>        
+
+      </div>  
+    </div>
+  </div>
+</div>

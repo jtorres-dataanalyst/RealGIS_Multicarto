@@ -1,0 +1,1 @@
+declare module 'geoserver-node-client';

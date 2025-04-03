@@ -1,0 +1,73 @@
+.map-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 30px;
+}
+  
+.map-frame {
+    border: 1px solid rgb(255, 0, 0);
+    height: 100%;
+}
+  
+#map {
+    height: 100%;
+}
+
+.leaflet-container {
+    cursor: default !important;
+}
+    
+.icon {
+    border-radius: 50%;
+    height: 35px;
+    width: 35px;
+}
+  
+.widgetsButtons {
+    /* overflow-x: auto;
+    overflow-y: hidden; */
+    position: relative;
+    z-index: 500;
+    display: flex;
+    flex-direction: row;//column;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+}
+  
+.widgetButton {
+    display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border: none;
+    cursor: pointer;
+    background: #ffffff;
+    margin-left: 8px;
+    //margin-top: 10px;
+}
+
+.widgetButtonSelected {
+    display: flex;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    border: none;
+    cursor: pointer;
+    background: #c0cedd;
+    margin-left: 8px;
+    //margin-top: 10px;
+}
+    
+.widgetButton:hover .icon {
+    background-color: rgb(240, 240, 240);
+    // filter: brightness(140%);
+    /* hue-rotate(200deg);  this will change the color of the icon*/
+}

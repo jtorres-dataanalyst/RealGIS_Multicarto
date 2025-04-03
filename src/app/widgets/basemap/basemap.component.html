@@ -1,0 +1,17 @@
+<app-title-bar [title]='"Mapas Base"' [icon]="'assets/img/svg/basemapIcon.svg'" (minimizeDialog)="onMinimize()" (maximizeDialog)="onMaximize()" (closeDialog_)="onClose()"></app-title-bar>
+
+<div id="divBasemapGallery" class="BasemapGallery">
+    <mat-grid-list cols="1" rowHeight="fit" style="height: 420px; margin: 5px"> 
+        <mat-grid-tile *ngFor="let bMap of baseMaps; let i = index" (click)="selectBmap(bMap, i)" [ngClass]="{'selected': i === selectedTile}">
+            <img class="image-map" [src]="bMap.img">
+            <div style="display: inline-block;">
+                <div class="name-map">
+                    {{bMap.name}}
+                </div>
+                <div class="description-map">
+                    {{bMap.description}}
+                </div>            
+            </div>
+        </mat-grid-tile>
+    </mat-grid-list>    
+</div>

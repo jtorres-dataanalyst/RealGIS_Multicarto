@@ -1,0 +1,46 @@
+.bar {
+    color: #00335C;
+    font-size: medium;
+    display: flex;
+    height: 35px;
+    background-color: #ECECEC;
+    align-items: center;
+    font-weight: bold;
+}
+
+.drag {
+    cursor: move;
+    flex-grow: 1;
+    align-items: center;
+    display: flex;
+}
+
+.widget-icon{
+    height: 24px;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+.widget-logo{
+    height: 15px;
+    margin-right: 5px;
+    margin-left: 5px;
+    margin-top: 5px;
+}
+
+.icon { 
+    height: 24px;
+    width: 24px;
+    cursor: pointer;
+}
+
+.icon-container{
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+.icon + .icon {
+    margin-left: 5px;
+}

@@ -1,0 +1,30 @@
+<app-title-bar [title]='"Editar Capa"' [icon]="'assets/img/svg/editar.svg'" (minimizeDialog)="onMinimize()" (maximizeDialog)="onMaximize()" (closeDialog_)="onClose()"></app-title-bar>
+<div id="divLayersList" class="LayersList">
+    <mat-accordion>
+        <mat-expansion-panel *ngFor="let wSpace of workSpaces" (opened)="panelOpenState.set(true)" (closed)="panelOpenState.set(false)">
+            <mat-expansion-panel-header>
+                <mat-panel-title> 
+                    <div class="name-wspace">
+                        {{wSpace.name}}
+                    </div> 
+                </mat-panel-title>
+                <mat-panel-description>
+                </mat-panel-description>
+            </mat-expansion-panel-header>
+                
+            <mat-grid-list cols="1" rowHeight="fit" style="height: 80px"> 
+                <mat-grid-tile *ngFor="let layer of wSpace.layers; let i = index">
+                    <mat-radio-button  [disabled]="!layer.enabled" [checked]="layer.state" (change)="selectLayer(wSpace, layer, i)">
+                        <div *ngIf="layer.enabled" class="content-wspace">
+                            {{layer.name}}
+                        </div>
+                        <div *ngIf="!layer.enabled" class="content-wspace-disabled"> 
+                            {{layer.name}}
+                        </div>
+                    </mat-radio-button>
+                </mat-grid-tile>
+            </mat-grid-list>
+                
+        </mat-expansion-panel>
+    </mat-accordion>
+</div>
